@@ -377,7 +377,6 @@ export default function CryptoTracker() {
                     priceInput.value = ''
                   }} className="px-3 py-2 bg-yellow-500 rounded-lg">Set</button>
                 </div>
-
               </div>
             ))}
           </div>
